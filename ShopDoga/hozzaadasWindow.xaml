@@ -1,0 +1,32 @@
+﻿<Window x:Class="ShopDoga.hozzaadasWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ShopDoga"
+        mc:Ignorable="d"
+        Title="hozzaadasWindow" Height="450" Width="800">
+    <Grid>
+		<StackPanel>
+			<TextBlock Text="Custumer Name"/>
+			<ComboBox x:Name="custemerNameComboBox"></ComboBox>
+
+			<TextBlock Text="Product Name"/>
+			<TextBox x:Name="productText"></TextBox>
+
+			<TextBlock Text="Quantity"/>
+			<TextBox x:Name="quantityTextBox"></TextBox>
+
+			<TextBlock Text="Order Date"/>
+			<DatePicker x:Name="orderDateDatePicker"></DatePicker>
+
+			<TextBlock Text="Completed"/>
+			<CheckBox x:Name="completeCheckBox"></CheckBox>
+
+			<Button x:Name="addNewConnectionButton" Width="100" Content="Add" HorizontalAlignment="Left" Margin="30,10,0,0" Click="addButtonClick"></Button>
+
+			<TextBlock x:Name="hibaSzoveg" Foreground="Red" Grid.Row="2" Margin="0,10,0,0"/>
+
+		</StackPanel>
+	</Grid>
+</Window>
